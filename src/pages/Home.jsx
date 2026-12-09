@@ -1,4 +1,3 @@
-
 import { useEffect, useRef, useState } from "react";
 
 import { Navbar } from "../components/Navbar";
@@ -25,11 +24,9 @@ export const Home = () => {
     let fallbackTimer;
     let isFinished = false;
 
-    // Preserve the original body overflow.
     bodyOverflowRef.current = document.body.style.overflow;
     document.body.style.overflow = "hidden";
 
-    // Start loading progress.
     const progress = setProgress(setLoadingPercent);
     progressRef.current = progress;
 
@@ -53,7 +50,6 @@ export const Home = () => {
         once: true,
       });
 
-      // Fallback prevents the loader from getting stuck.
       fallbackTimer = setTimeout(finishLoading, 4000);
     }
 
@@ -63,7 +59,6 @@ export const Home = () => {
 
       window.removeEventListener("load", finishLoading);
 
-      // Stop progress without forcing it to 100%.
       progress.stop();
 
       if (progressRef.current === progress) {
@@ -81,13 +76,11 @@ export const Home = () => {
 
     setShowLoader(false);
 
-    // Restore the original scroll behavior.
     document.body.style.overflow = bodyOverflowRef.current;
   };
 
   return (
     <>
-      {/* Opening Loading Animation */}
       {showLoader && (
         <Loading
           percent={loadingPercent}
@@ -95,7 +88,6 @@ export const Home = () => {
         />
       )}
 
-      {/* Portfolio Content */}
       <div
         className={`portfolio-content min-h-screen overflow-x-hidden bg-background text-foreground ${
           !showLoader ? "portfolio-visible" : ""
