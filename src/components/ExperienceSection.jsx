@@ -32,26 +32,32 @@ export const ExperienceSection = () => {
     >
       {/* AMBIENT BACKGROUND LIGHTING */}
 
-      <div className="
-        pointer-events-none absolute
-        -top-20 left-[15%]
-        h-96 w-96 rounded-full
-        bg-blue-600/[0.13] blur-[130px]
-      " />
+      <div
+        className="
+          pointer-events-none absolute
+          -top-20 left-[15%]
+          h-96 w-96 rounded-full
+          bg-blue-600/[0.13] blur-[130px]
+        "
+      />
 
-      <div className="
-        pointer-events-none absolute
-        top-[45%] right-[-10%]
-        h-96 w-96 rounded-full
-        bg-indigo-500/[0.10] blur-[140px]
-      " />
+      <div
+        className="
+          pointer-events-none absolute
+          top-[45%] right-[-10%]
+          h-96 w-96 rounded-full
+          bg-indigo-500/[0.10] blur-[140px]
+        "
+      />
 
-      <div className="
-        pointer-events-none absolute
-        bottom-0 left-[30%]
-        h-80 w-80 rounded-full
-        bg-cyan-500/[0.07] blur-[120px]
-      " />
+      <div
+        className="
+          pointer-events-none absolute
+          bottom-0 left-[30%]
+          h-80 w-80 rounded-full
+          bg-cyan-500/[0.07] blur-[120px]
+        "
+      />
 
       <div className="
         container relative z-10
@@ -94,9 +100,7 @@ export const ExperienceSection = () => {
 
         {/* EXPERIENCE TIMELINE */}
 
-        <div className="
-          relative max-w-4xl mx-auto
-        ">
+        <div className="relative max-w-4xl mx-auto">
 
           {/* TIMELINE LINE */}
 
@@ -117,25 +121,16 @@ export const ExperienceSection = () => {
               className="relative pl-16 md:pl-20"
             >
 
-              {/* TIMELINE GLASS ICON */}
+              {/* SOLID TIMELINE ICON */}
 
               <div className="
                 absolute left-0 top-7 z-20
                 flex items-center justify-center
                 w-11 h-11 md:w-14 md:h-14
                 rounded-full
-
-                border border-white/25
-
-                bg-gradient-to-br
-                from-white/[0.16]
-                via-white/[0.07]
-                to-blue-500/[0.12]
-
-                backdrop-blur-2xl
-                backdrop-saturate-200
-
-                shadow-[0_8px_30px_rgba(0,0,0,0.30),0_0_25px_rgba(0,113,227,0.16),inset_0_1px_1px_rgba(255,255,255,0.25)]
+                border border-blue-400/25
+                bg-[#10213A]
+                shadow-[0_8px_25px_rgba(0,0,0,0.35),0_0_20px_rgba(0,113,227,0.12)]
               ">
                 <Briefcase className="
                   w-5 h-5 md:w-6 md:h-6
@@ -143,83 +138,37 @@ export const ExperienceSection = () => {
                 " />
               </div>
 
-              {/* EXPERIENCE GLASS CARD */}
+              {/* SOLID EXPERIENCE CARD */}
 
               <article className="
-                group relative isolate
+                group relative
                 overflow-hidden
-
                 p-6 md:p-10
                 rounded-[28px]
-
-                border border-white/[0.19]
-
-                bg-gradient-to-br
-                from-white/[0.12]
-                via-white/[0.045]
-                to-blue-500/[0.07]
-
-                backdrop-blur-3xl
-                backdrop-saturate-200
-
-                shadow-[0_18px_55px_rgba(0,0,0,0.30),inset_0_1px_1px_rgba(255,255,255,0.22)]
-
+                border border-white/[0.10]
+                bg-[#0D111A]
+                shadow-[0_18px_45px_rgba(0,0,0,0.30)]
                 transition-all duration-500
-
                 hover:-translate-y-1
-                hover:border-blue-300/40
-
-                hover:shadow-[0_24px_65px_rgba(0,0,0,0.40),0_0_35px_rgba(0,113,227,0.12),inset_0_1px_1px_rgba(255,255,255,0.30)]
+                hover:border-blue-400/35
+                hover:bg-[#111827]
+                hover:shadow-[0_24px_55px_rgba(0,0,0,0.40),0_0_30px_rgba(0,113,227,0.08)]
               ">
 
-                {/* TOP REFLECTION */}
-
-                <div className="
-                  pointer-events-none absolute
-                  inset-x-10 top-0 h-px
-                  bg-gradient-to-r
-                  from-transparent via-white/70 to-transparent
-                " />
-
-                {/* GLASS SURFACE */}
-
-                <div className="
-                  pointer-events-none absolute inset-0
-                  bg-gradient-to-br
-                  from-white/[0.08]
-                  via-transparent
-                  to-blue-400/[0.08]
-                  opacity-80
-                  transition-opacity duration-500
-                  group-hover:opacity-100
-                " />
-
-                {/* AMBIENT LIGHT */}
+                {/* SUBTLE BLUE ACCENT */}
 
                 <div className="
                   pointer-events-none absolute
                   -right-24 -top-24
                   h-72 w-72 rounded-full
-                  bg-blue-400/[0.16]
+                  bg-blue-500/[0.08]
                   blur-[100px]
                   transition-all duration-700
                   group-hover:scale-125
-                  group-hover:bg-blue-400/[0.24]
+                  group-hover:bg-blue-500/[0.14]
                 " />
 
-                <div className="
-                  pointer-events-none absolute
-                  -bottom-28 -left-20
-                  h-64 w-64 rounded-full
-                  bg-indigo-500/[0.09]
-                  blur-[100px]
-                " />
-
-                {/* CARD CONTENT */}
-
-                <div className="
-                  relative z-10
-                ">
+                <div className="relative z-10">
 
                   {/* CARD HEADER */}
 
@@ -269,44 +218,34 @@ export const ExperienceSection = () => {
 
                     </div>
 
-                    {/* GLASS DATE BADGE */}
+                    {/* SOLID DATE BADGE */}
 
                     <div className="
                       inline-flex items-center gap-2
                       self-start
                       px-4 py-2.5
                       rounded-full
-
-                      border border-white/[0.18]
-
-                      bg-gradient-to-br
-                      from-white/[0.13]
-                      to-white/[0.045]
-
-                      backdrop-blur-2xl
-
-                      shadow-[inset_0_1px_0_rgba(255,255,255,0.18)]
-
+                      border border-white/[0.10]
+                      bg-[#171D29]
                       text-sm text-white/75
                       whitespace-nowrap
                     ">
+
                       <CalendarDays className="
                         w-4 h-4 text-[#2997FF]
                       " />
 
                       {exp.duration}
+
                     </div>
 
                   </div>
 
-                  {/* REFLECTIVE DIVIDER */}
+                  {/* DIVIDER */}
 
                   <div className="
                     h-px mb-8
-                    bg-gradient-to-r
-                    from-white/20
-                    via-white/[0.08]
-                    to-transparent
+                    bg-white/[0.10]
                   " />
 
                   {/* EXPERIENCE OVERVIEW */}
@@ -340,9 +279,7 @@ export const ExperienceSection = () => {
                       Areas of Exposure
                     </h4>
 
-                    <div className="
-                      flex flex-wrap gap-3
-                    ">
+                    <div className="flex flex-wrap gap-3">
 
                       {exp.skills.map((skill) => (
                         <span
@@ -350,23 +287,12 @@ export const ExperienceSection = () => {
                           className="
                             px-4 py-2.5
                             rounded-full
-
-                            border border-blue-300/20
-
-                            bg-gradient-to-br
-                            from-blue-400/[0.15]
-                            to-blue-500/[0.055]
-
-                            backdrop-blur-xl
-
+                            border border-blue-400/20
+                            bg-[#10213A]
                             text-sm text-[#80BDFF]
-
-                            shadow-[inset_0_1px_0_rgba(255,255,255,0.12)]
-
                             transition-all duration-300
-
-                            hover:bg-blue-400/[0.20]
-                            hover:border-blue-300/40
+                            hover:bg-[#142D4C]
+                            hover:border-blue-400/40
                             hover:text-white
                           "
                         >
@@ -387,16 +313,37 @@ export const ExperienceSection = () => {
 
         </div>
 
-        {/* CLOSING STATEMENT */}
+        {/* CLOSING STATEMENT CAPSULE */}
 
-        <div className="mt-20 text-center">
+        <div className="mt-20 flex justify-center">
 
-          <p className="
-            text-sm md:text-base
-            text-white/40 tracking-wide
+          <div className="
+            inline-flex items-center justify-center
+            gap-3
+            rounded-full
+            border border-white/[0.10]
+            bg-[#0D111A]
+            px-6 py-4
+            shadow-[0_8px_25px_rgba(0,0,0,0.20)]
           ">
-            Every experience is an opportunity to grow.
-          </p>
+
+            <span className="
+              h-2.5 w-2.5 shrink-0
+              rounded-full
+              bg-[#2997FF]
+              shadow-[0_0_14px_rgba(41,151,255,0.85)]
+            " />
+
+            <p className="
+              text-xs md:text-sm
+              font-medium
+              tracking-wide
+              text-white/65
+            ">
+              Every experience is an opportunity to grow.
+            </p>
+
+          </div>
 
         </div>
 

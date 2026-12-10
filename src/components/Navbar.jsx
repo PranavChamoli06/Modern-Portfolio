@@ -1,6 +1,6 @@
-
 import { useEffect, useRef, useState } from "react";
 import { Menu, X } from "lucide-react";
+import { motion } from "framer-motion";
 
 const navItems = [
   { name: "Home", href: "#hero" },
@@ -16,6 +16,19 @@ export const Navbar = () => {
   const [isMobileOpen, setIsMobileOpen] = useState(false);
   const ticking = useRef(false);
 
+  // Enable smooth scrolling while preserving the previous setting.
+  useEffect(() => {
+    const previousScrollBehavior =
+      document.documentElement.style.scrollBehavior;
+
+    document.documentElement.style.scrollBehavior = "smooth";
+
+    return () => {
+      document.documentElement.style.scrollBehavior =
+        previousScrollBehavior;
+    };
+  }, []);
+
   // Active section detection
   useEffect(() => {
     const updateActiveSection = () => {
@@ -27,9 +40,7 @@ export const Navbar = () => {
 
         if (!section) return;
 
-        if (
-          section.getBoundingClientRect().top <= activationPoint
-        ) {
+        if (section.getBoundingClientRect().top <= activationPoint) {
           currentSection = item.href.slice(1);
         }
       });
@@ -116,6 +127,18 @@ export const Navbar = () => {
                 `}
               >
                 {item.name}
+
+                {isActive && (
+                  <motion.span
+                    layoutId="navbar-active-indicator"
+                    className="absolute -bottom-1 left-0 h-[2px] w-full rounded-full bg-[#2997FF]"
+                    transition={{
+                      type: "spring",
+                      stiffness: 380,
+                      damping: 32,
+                    }}
+                  />
+                )}
               </a>
             );
           })}
@@ -177,7 +200,7 @@ export const Navbar = () => {
           aria-hidden={!isMobileOpen}
         >
           <div className="flex flex-col">
-            {navItems.map((item, index) => {
+            {navItems.map((item) => {
               const isActive =
                 activeSection === item.href.slice(1);
 

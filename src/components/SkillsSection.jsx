@@ -65,26 +65,32 @@ export const SkillsSection = () => {
     >
       {/* AMBIENT BACKGROUND LIGHTING */}
 
-      <div className="
-        pointer-events-none absolute
-        -top-20 left-[10%]
-        h-96 w-96 rounded-full
-        bg-blue-600/[0.13] blur-[130px]
-      " />
+      <div
+        className="
+          pointer-events-none absolute
+          -top-20 left-[10%]
+          h-96 w-96 rounded-full
+          bg-blue-600/[0.13] blur-[130px]
+        "
+      />
 
-      <div className="
-        pointer-events-none absolute
-        top-[40%] right-[-10%]
-        h-96 w-96 rounded-full
-        bg-indigo-500/[0.10] blur-[140px]
-      " />
+      <div
+        className="
+          pointer-events-none absolute
+          top-[40%] right-[-10%]
+          h-96 w-96 rounded-full
+          bg-indigo-500/[0.10] blur-[140px]
+        "
+      />
 
-      <div className="
-        pointer-events-none absolute
-        bottom-0 left-[35%]
-        h-80 w-80 rounded-full
-        bg-cyan-500/[0.07] blur-[120px]
-      " />
+      <div
+        className="
+          pointer-events-none absolute
+          bottom-0 left-[35%]
+          h-80 w-80 rounded-full
+          bg-cyan-500/[0.07] blur-[120px]
+        "
+      />
 
       <div className="container relative z-10 mx-auto max-w-6xl">
 
@@ -92,38 +98,46 @@ export const SkillsSection = () => {
 
         <div className="text-center mb-20">
 
-          <span className="
-            text-sm font-medium
-            tracking-[0.25em] uppercase
-            text-[#0071E3]
-          ">
+          <span
+            className="
+              text-sm font-medium
+              tracking-[0.25em] uppercase
+              text-[#0071E3]
+            "
+          >
             What I work with
           </span>
 
-          <h2 className="
-            mt-5 text-4xl md:text-6xl lg:text-7xl
-            font-semibold tracking-tight
-          ">
+          <h2
+            className="
+              mt-5 text-4xl md:text-6xl lg:text-7xl
+              font-semibold tracking-tight
+            "
+          >
             My <span className="text-[#0071E3]">Skills.</span>
           </h2>
 
-          <p className="
-            mt-6 max-w-2xl mx-auto
-            text-lg md:text-xl
-            leading-relaxed text-white/50
-          ">
+          <p
+            className="
+              mt-6 max-w-2xl mx-auto
+              text-lg md:text-xl
+              leading-relaxed text-white/50
+            "
+          >
             Technologies and tools I use to turn ideas
             into functional digital solutions.
           </p>
 
         </div>
 
-        {/* STAGGERED GLASS SKILLS GRID */}
+        {/* SKILLS GRID */}
 
-        <div className="
-          grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6
-          gap-5 md:gap-6
-        ">
+        <div
+          className="
+            grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6
+            gap-5 md:gap-6
+          "
+        >
 
           {skillGroups.map((group, index) => {
             const Icon = group.icon;
@@ -139,7 +153,7 @@ export const SkillsSection = () => {
               <div
                 key={group.number}
                 className={`
-                  group relative isolate
+                  group relative
                   col-span-1 md:col-span-1 lg:col-span-2
                   ${desktopPosition}
                   flex flex-col
@@ -147,143 +161,105 @@ export const SkillsSection = () => {
                   overflow-hidden
                   rounded-[26px]
                   p-7 md:p-8
-
-                  border border-white/[0.18]
-
-                  bg-gradient-to-br
-                  from-white/[0.12]
-                  via-white/[0.045]
-                  to-blue-500/[0.07]
-
-                  backdrop-blur-3xl
-                  backdrop-saturate-200
-
-                  shadow-[0_15px_45px_rgba(0,0,0,0.30),inset_0_1px_1px_rgba(255,255,255,0.20)]
-
+                  border border-white/[0.10]
+                  bg-[#0D111A]
+                  shadow-[0_12px_35px_rgba(0,0,0,0.25)]
                   transition-all duration-500
-
                   hover:-translate-y-2
-                  hover:border-blue-300/40
-
-                  hover:shadow-[0_22px_60px_rgba(0,0,0,0.40),0_0_30px_rgba(0,113,227,0.12),inset_0_1px_1px_rgba(255,255,255,0.30)]
+                  hover:border-blue-400/35
+                  hover:bg-[#111827]
+                  hover:shadow-[0_20px_45px_rgba(0,0,0,0.35),0_0_25px_rgba(0,113,227,0.08)]
                 `}
               >
 
-                {/* TOP GLASS REFLECTION */}
+                {/* SUBTLE BLUE ACCENT */}
 
-                <div className="
-                  pointer-events-none absolute
-                  inset-x-8 top-0 h-px
-                  bg-gradient-to-r
-                  from-transparent via-white/70 to-transparent
-                " />
+                <div
+                  className="
+                    pointer-events-none absolute
+                    -right-20 -top-20
+                    h-52 w-52 rounded-full
+                    bg-blue-500/[0.07]
+                    blur-[75px]
+                    transition-all duration-700
+                    group-hover:scale-125
+                    group-hover:bg-blue-500/[0.13]
+                  "
+                />
 
-                {/* GLASS SURFACE */}
-
-                <div className="
-                  pointer-events-none absolute inset-0
-                  bg-gradient-to-br
-                  from-white/[0.08]
-                  via-transparent
-                  to-blue-400/[0.07]
-                  opacity-80
-                  transition-opacity duration-500
-                  group-hover:opacity-100
-                " />
-
-                {/* AMBIENT BLUE LIGHT */}
-
-                <div className="
-                  pointer-events-none absolute
-                  -right-20 -top-20
-                  h-64 w-64 rounded-full
-                  bg-blue-400/[0.15]
-                  blur-[85px]
-                  transition-all duration-700
-                  group-hover:scale-125
-                  group-hover:bg-blue-400/[0.24]
-                " />
-
-                <div className="
-                  pointer-events-none absolute
-                  -bottom-24 -left-20
-                  h-48 w-48 rounded-full
-                  bg-indigo-500/[0.09]
-                  blur-[80px]
-                " />
-
-                {/* CARD CONTENT */}
-
-                <div className="
-                  relative z-10
-                  flex flex-col flex-1
-                ">
+                <div
+                  className="
+                    relative z-10
+                    flex flex-col flex-1
+                  "
+                >
 
                   {/* CARD HEADER */}
 
-                  <div className="
-                    flex justify-between items-center
-                    mb-9
-                  ">
+                  <div
+                    className="
+                      flex justify-between items-center
+                      mb-9
+                    "
+                  >
 
-                    <span className="
-                      text-sm tracking-widest
-                      text-white/40 font-medium
-                    ">
+                    <span
+                      className="
+                        text-sm tracking-widest
+                        text-white/40 font-medium
+                      "
+                    >
                       {group.number}
                     </span>
 
-                    <div className="
-                      w-12 h-12
-                      flex items-center justify-center
-                      rounded-2xl
-
-                      border border-white/20
-
-                      bg-gradient-to-br
-                      from-white/[0.16]
-                      to-blue-500/[0.12]
-
-                      backdrop-blur-2xl
-
-                      shadow-[0_8px_25px_rgba(0,0,0,0.20),inset_0_1px_0_rgba(255,255,255,0.25)]
-
-                      transition-all duration-500
-
-                      group-hover:scale-110
-                      group-hover:border-blue-300/40
-                    ">
-                      <Icon className="
-                        w-5 h-5 text-[#2997FF]
-                      " />
+                    <div
+                      className="
+                        w-12 h-12
+                        flex items-center justify-center
+                        rounded-2xl
+                        border border-blue-400/20
+                        bg-[#10213A]
+                        transition-all duration-500
+                        group-hover:scale-110
+                        group-hover:border-blue-400/45
+                        group-hover:bg-[#142D4C]
+                      "
+                    >
+                      <Icon className="w-5 h-5 text-[#2997FF]" />
                     </div>
 
                   </div>
 
                   {/* CARD TEXT */}
 
-                  <h3 className="
-                    text-xl font-semibold
-                    tracking-tight mb-3
-                    text-white
-                  ">
+                  <h3
+                    className="
+                      text-xl font-semibold
+                      tracking-tight mb-3
+                      text-white
+                    "
+                  >
                     {group.title}
                   </h3>
 
-                  <p className="
-                    text-sm text-white/60
-                    leading-relaxed mb-7
-                  ">
+                  <p
+                    className="
+                      text-sm text-white/60
+                      leading-relaxed mb-7
+                    "
+                  >
                     {group.description}
                   </p>
 
                   {/* TECHNOLOGY TAGS */}
 
-                  <div className="
-                    flex flex-wrap gap-2
-                    mt-auto pt-5
-                    border-t border-white/[0.14]
-                  ">
+                  <div
+                    className="
+                      flex flex-wrap gap-2
+                      mt-auto pt-5
+                      border-t border-white/[0.10]
+                    "
+                  >
 
                     {group.skills.map((skill) => (
                       <span
@@ -291,21 +267,13 @@ export const SkillsSection = () => {
                         className="
                           px-3 py-2
                           rounded-full
-
-                          border border-white/[0.16]
-                          bg-white/[0.08]
-
+                          border border-white/[0.10]
+                          bg-[#171D29]
                           text-sm text-white/75
-
-                          backdrop-blur-xl
-
-                          shadow-[inset_0_1px_0_rgba(255,255,255,0.12)]
-
                           transition-all duration-300
-
-                          hover:bg-blue-500/[0.16]
+                          hover:bg-[#10213A]
                           hover:text-[#70B7FF]
-                          hover:border-blue-400/40
+                          hover:border-blue-400/30
                         "
                       >
                         {skill}
@@ -328,68 +296,62 @@ export const SkillsSection = () => {
 
           <div className="text-center mb-12">
 
-            <span className="
-              text-sm tracking-[0.25em]
-              uppercase text-[#0071E3]
-              font-medium
-            ">
+            <span
+              className="
+                text-sm tracking-[0.25em]
+                uppercase text-[#0071E3]
+                font-medium
+              "
+            >
               My Development Setup
             </span>
 
-            <h3 className="
-              mt-4 text-3xl md:text-4xl
-              font-semibold tracking-tight
-            ">
+            <h3
+              className="
+                mt-4 text-3xl md:text-4xl
+                font-semibold tracking-tight
+              "
+            >
               Tools &{" "}
               <span className="text-[#0071E3]">
                 Technologies.
               </span>
             </h3>
 
-            <p className="
-              mt-4 text-white/50
-              text-base md:text-lg
-            ">
+            <p
+              className="
+                mt-4 text-white/50
+                text-base md:text-lg
+              "
+            >
               Tools I use throughout my development workflow.
             </p>
 
           </div>
 
-          {/* GLASS TOOL PILLS */}
+          {/* TOOL PILLS */}
 
-          <div className="
-            flex flex-wrap justify-center gap-3
-            max-w-4xl mx-auto
-          ">
+          <div
+            className="
+              flex flex-wrap justify-center gap-3
+              max-w-4xl mx-auto
+            "
+          >
 
             {tools.map((tool) => (
               <span
                 key={tool}
                 className="
-                  relative overflow-hidden
-
                   px-5 py-3
                   rounded-full
-
-                  border border-white/[0.17]
-
-                  bg-gradient-to-br
-                  from-white/[0.12]
-                  to-white/[0.035]
-
-                  backdrop-blur-2xl
-                  backdrop-saturate-150
-
+                  border border-white/[0.10]
+                  bg-[#0D111A]
                   text-sm md:text-base
                   text-white/75
-
-                  shadow-[0_5px_20px_rgba(0,0,0,0.20),inset_0_1px_0_rgba(255,255,255,0.16)]
-
                   transition-all duration-300
-
                   hover:-translate-y-1
-                  hover:border-blue-300/40
-                  hover:bg-blue-500/[0.10]
+                  hover:border-blue-400/35
+                  hover:bg-[#10213A]
                   hover:text-[#70B7FF]
                 "
               >
@@ -401,16 +363,43 @@ export const SkillsSection = () => {
 
         </div>
 
-        {/* CLOSING STATEMENT */}
+        {/* CLOSING STATEMENT CAPSULE */}
 
-        <div className="mt-20 text-center">
+        <div className="mt-20 flex justify-center">
 
-          <p className="
-            text-sm md:text-base
-            text-white/40 tracking-wide
-          ">
-            Learning new technologies. Building better solutions.
-          </p>
+          <div
+            className="
+              inline-flex items-center justify-center
+              gap-3
+              rounded-full
+              border border-white/[0.10]
+              bg-[#0D111A]
+              px-6 py-4
+              shadow-[0_8px_25px_rgba(0,0,0,0.20)]
+            "
+          >
+
+            <span
+              className="
+                h-2.5 w-2.5 shrink-0
+                rounded-full
+                bg-[#2997FF]
+                shadow-[0_0_14px_rgba(41,151,255,0.85)]
+              "
+            />
+
+            <p
+              className="
+                text-xs md:text-sm
+                font-medium
+                tracking-wide
+                text-white/65
+              "
+            >
+               Learning new technologies. Building better solutions.
+            </p>
+
+          </div>
 
         </div>
 

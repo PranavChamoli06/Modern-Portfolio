@@ -1,3 +1,4 @@
+
 import { useEffect, useRef, useState } from "react";
 
 import { Navbar } from "../components/Navbar";
@@ -15,8 +16,6 @@ export const Home = () => {
   const [loadingPercent, setLoadingPercent] = useState(0);
   const [showLoader, setShowLoader] = useState(true);
 
-  const progressRef = useRef(null);
-  const completedRef = useRef(false);
   const bodyOverflowRef = useRef("");
 
   useEffect(() => {
@@ -28,7 +27,6 @@ export const Home = () => {
     document.body.style.overflow = "hidden";
 
     const progress = setProgress(setLoadingPercent);
-    progressRef.current = progress;
 
     const finishLoading = () => {
       if (isFinished) return;
@@ -61,19 +59,11 @@ export const Home = () => {
 
       progress.stop();
 
-      if (progressRef.current === progress) {
-        progressRef.current = null;
-      }
-
       document.body.style.overflow = bodyOverflowRef.current;
     };
   }, []);
 
   const handleLoadingComplete = () => {
-    if (completedRef.current) return;
-
-    completedRef.current = true;
-
     setShowLoader(false);
 
     document.body.style.overflow = bodyOverflowRef.current;
@@ -88,11 +78,8 @@ export const Home = () => {
         />
       )}
 
-      <div
-        className={`portfolio-content min-h-screen overflow-x-hidden bg-background text-foreground ${
-          !showLoader ? "portfolio-visible" : ""
-        }`}
-      >
+      {/* Portfolio is rendered underneath the loading screen */}
+      <div className="portfolio-content portfolio-visible min-h-screen overflow-x-hidden bg-background text-foreground">
         <Navbar />
 
         <main>

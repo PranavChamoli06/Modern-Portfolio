@@ -1,3 +1,4 @@
+
 import { Briefcase, Code2, Database } from "lucide-react";
 
 const expertise = [
@@ -133,10 +134,11 @@ export const AboutSection = () => {
 
           </div>
 
-          {/* ORIGINAL STATIC PROFILE IMAGE */}
+          {/* PROFILE IMAGE — DESKTOP AND LAPTOP ONLY */}
 
           <div
             className="
+              hidden lg:block
               relative w-full max-w-[390px]
               mx-auto lg:ml-auto lg:mr-0
             "
@@ -273,77 +275,20 @@ export const AboutSection = () => {
               <div
                 key={item.number}
                 className="
-                  group relative isolate
+                  group relative
                   flex flex-col min-h-[340px]
                   overflow-hidden
-                  rounded-[28px]
-                  border border-white/[0.20]
-                  bg-gradient-to-br
-                  from-white/[0.13]
-                  via-white/[0.055]
-                  to-blue-500/[0.075]
-                  backdrop-blur-3xl
-                  backdrop-saturate-200
-                  shadow-[0_15px_45px_rgba(0,0,0,0.30),inset_0_1px_1px_rgba(255,255,255,0.22)]
+                  rounded-[24px]
+                  border border-white/[0.10]
+                  bg-[#0D111A]
+                  shadow-[0_12px_35px_rgba(0,0,0,0.25)]
                   transition-all duration-500
                   hover:-translate-y-2
-                  hover:border-blue-300/40
-                  hover:shadow-[0_22px_65px_rgba(0,0,0,0.40),0_0_35px_rgba(0,113,227,0.15),inset_0_1px_1px_rgba(255,255,255,0.3)]
+                  hover:border-blue-400/35
+                  hover:bg-[#111827]
+                  hover:shadow-[0_20px_45px_rgba(0,0,0,0.35),0_0_25px_rgba(0,113,227,0.08)]
                 "
               >
-
-                {/* TOP REFLECTION */}
-
-                <div
-                  className="
-                    pointer-events-none absolute
-                    inset-x-8 top-0 h-px
-                    bg-gradient-to-r
-                    from-transparent via-white/75 to-transparent
-                  "
-                />
-
-                {/* GLASS REFLECTION */}
-
-                <div
-                  className="
-                    pointer-events-none absolute inset-0
-                    bg-gradient-to-br
-                    from-white/[0.09]
-                    via-transparent
-                    to-blue-400/[0.08]
-                    opacity-80
-                    transition-opacity duration-500
-                    group-hover:opacity-100
-                  "
-                />
-
-                {/* AMBIENT LIGHT */}
-
-                <div
-                  className="
-                    pointer-events-none absolute
-                    -right-20 -top-20
-                    h-64 w-64 rounded-full
-                    bg-blue-400/[0.16]
-                    blur-[85px]
-                    transition-all duration-700
-                    group-hover:bg-blue-400/[0.25]
-                    group-hover:scale-125
-                  "
-                />
-
-                <div
-                  className="
-                    pointer-events-none absolute
-                    -bottom-24 -left-20
-                    h-52 w-52 rounded-full
-                    bg-indigo-500/[0.09]
-                    blur-[80px]
-                  "
-                />
-
-                {/* CARD CONTENT */}
 
                 <div
                   className="
@@ -357,14 +302,14 @@ export const AboutSection = () => {
                   <div
                     className="
                       flex items-center justify-between
-                      mb-12
+                      mb-9
                     "
                   >
 
                     <span
                       className="
                         text-sm font-medium
-                        tracking-widest text-white/45
+                        tracking-widest text-white/40
                       "
                     >
                       {item.number}
@@ -374,15 +319,12 @@ export const AboutSection = () => {
                       className="
                         flex items-center justify-center
                         h-14 w-14 rounded-2xl
-                        border border-white/20
-                        bg-gradient-to-br
-                        from-white/[0.16]
-                        to-blue-500/[0.12]
-                        backdrop-blur-2xl
-                        shadow-[0_8px_25px_rgba(0,0,0,0.20),inset_0_1px_0_rgba(255,255,255,0.25)]
+                        border border-blue-400/20
+                        bg-[#10213A]
                         transition-all duration-500
                         group-hover:scale-110
-                        group-hover:border-blue-300/40
+                        group-hover:border-blue-400/45
+                        group-hover:bg-[#142D4C]
                       "
                     >
                       <Icon
@@ -409,7 +351,7 @@ export const AboutSection = () => {
                     <p
                       className="
                         text-sm md:text-base
-                        leading-relaxed text-white/65
+                        leading-relaxed text-white/55
                       "
                     >
                       {item.description}
@@ -417,13 +359,11 @@ export const AboutSection = () => {
 
                   </div>
 
-                  {/* CARD TAGS */}
-
                   <div
                     className="
                       flex flex-wrap gap-2
                       mt-8 pt-5
-                      border-t border-white/[0.15]
+                      border-t border-white/[0.10]
                     "
                   >
 
@@ -432,16 +372,14 @@ export const AboutSection = () => {
                         key={tag}
                         className="
                           rounded-full
-                          border border-white/[0.16]
-                          bg-white/[0.09]
+                          border border-white/[0.10]
+                          bg-[#171D29]
                           px-3 py-2
                           text-xs font-medium
-                          text-white/70
-                          backdrop-blur-xl
-                          shadow-[inset_0_1px_0_rgba(255,255,255,0.12)]
+                          text-white/65
                           transition-all duration-300
-                          group-hover:bg-white/[0.13]
-                          group-hover:border-white/25
+                          group-hover:border-blue-400/20
+                          group-hover:text-white/80
                         "
                       >
                         {tag}
@@ -458,7 +396,7 @@ export const AboutSection = () => {
 
         </div>
 
-        {/* CENTERED CLOSING STATEMENT */}
+        {/* CLOSING STATEMENT */}
 
         <div
           className="
@@ -472,11 +410,9 @@ export const AboutSection = () => {
             className="
               inline-flex items-center justify-center
               gap-3 rounded-full
-              border border-white/15
-              bg-white/[0.07]
+              border border-white/[0.10]
+              bg-[#0D111A]
               px-6 py-3
-              backdrop-blur-2xl
-              shadow-[inset_0_1px_0_rgba(255,255,255,0.15)]
             "
           >
 
